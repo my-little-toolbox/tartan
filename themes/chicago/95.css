@@ -1,0 +1,25 @@
+/* Chicago 95 : les couleurs système classiques, et le terminal façon
+   invite MS-DOS (palette VGA, gris clair sur noir ; seul le bleu est
+   éclairci, les invites écrivant souvent en noir sur bleu). */
+@import "style.css";
+@variant "95";
+
+:root {
+  --terminal-text: #c0c0c0;
+  --ansi-0: #000000;
+  --ansi-1: #aa0000;
+  --ansi-2: #00aa00;
+  --ansi-3: #aa5500;
+  --ansi-4: #4a7dff;
+  --ansi-5: #aa00aa;
+  --ansi-6: #00aaaa;
+  --ansi-7: #aaaaaa;
+  --ansi-8: #555555;
+  --ansi-9: #ff5555;
+  --ansi-10: #55ff55;
+  --ansi-11: #ffff55;
+  --ansi-12: #8aa8ff;
+  --ansi-13: #ff55ff;
+  --ansi-14: #55ffff;
+  --ansi-15: #ffffff;
+}

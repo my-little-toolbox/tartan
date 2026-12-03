@@ -1,0 +1,25 @@
+/* CDE Classic : le document sur le sable de CDE. */
+@import "style.css";
+@variant "Classic";
+
+:root {
+  --page: #dcd0c6;
+  --ink: #000000;
+  --title: #1e4e5e;
+  --heading-1: #1e5a6e;
+  --heading-2: #7a3e1a;
+  --heading-3: #2e6e4e;
+  --heading-4: #6e2e5a;
+  --checkbox: #000000;
+  --done: #2e7d32;
+  --done-text: #6e625a;
+  --todo: #a0283c;
+  --directive: #3e6e8a;
+  --doc-link: #1e4e8e;
+  --cursor: #000000;
+  --selection: #78b0c0;
+  --mode-line: #5496a8;
+  --mode-line-text: #000000;
+  --mode-line-inactive: #a89a90;
+  --mode-line-inactive-text: #3a3a3a;
+}

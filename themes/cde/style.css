@@ -1,0 +1,140 @@
+/* Famille CDE (Common Desktop Environment) : la forme, et la palette
+   d'habillage par défaut (sable et bleu canard). Les variantes
+   (classic.css, emacs.css) importent ce fichier et changent des couleurs.
+
+   Reliefs de 2 pixels, angles droits, menus de Motif sur la barre bleue
+   (l'entrée choisie s'enfonce), flèches en triangles en relief, boutons de
+   la barre d'outils en relief comme les autres, boîtes de dialogue dans la
+   fenêtre. */
+
+@theme "CDE";
+
+:root {
+  /* Habillage. */
+  --text: #000000;
+  --face: #c4b4a8;          /* fond des fenêtres et des boutons */
+  --face-hover: #d2c4ba;    /* bouton survolé */
+  --deep: #a89a90;          /* bouton enfoncé, gouttières */
+  --light: #ece2da;         /* arête éclairée */
+  --shadow: #6e625a;        /* arête dans l'ombre */
+  --field: #dcd0c6;         /* champs de saisie */
+  --weak-text: #6e625a;
+  --accent: #5496a8;        /* bleu canard : barre de menus, sélection */
+  --accent-text: #000000;
+  --accent-hover: #488495;  /* entrée de menu choisie */
+  --accent-light: #9cc8d4;  /* arêtes sur le bleu canard */
+  --accent-shadow: #2a5561;
+  --link: #1e4e8e;
+}
+
+window, panel { background: var(--face); color: var(--text); }
+window:disabled { color: var(--weak-text); }
+field { background: var(--field); color: var(--text); bevel: 2px var(--shadow) var(--light); }
+link { color: var(--link); }
+list-item:selected { background: var(--accent); color: var(--accent-text); }
+
+/* Boutons : en relief ; enfoncés, plus sombres et en creux. */
+button {
+  background: var(--face);
+  padding: 4px 10px;
+  border: 1px var(--shadow);
+  bevel: 2px var(--light) var(--shadow);
+}
+button:hover { background: var(--face-hover); }
+button:active {
+  background: var(--deep);
+  border: 1px var(--text);
+  bevel: 2px var(--shadow) var(--light);
+}
+button:open { background: var(--deep); }
+/* Barre d'outils : des boutons ordinaires, en relief, avec de l'air en haut
+   et en bas entre le relief et leur contenu. */
+toolbar-button {
+  background: var(--face);
+  padding: 4px 0px;
+  bevel: 2px var(--light) var(--shadow);
+}
+toolbar-button:hover { background: var(--face-hover); }
+toolbar-button:active { background: var(--deep); bevel: 2px var(--shadow) var(--light); }
+
+/* Barre de menus et menus de Motif, sur le bleu canard : l'entrée choisie
+   s'enfonce et s'assombrit. */
+menu-bar {
+  background: var(--accent);
+  color: var(--accent-text);
+  padding: 3px 6px;
+  bevel: 2px var(--light) var(--shadow);
+}
+menu-bar-item { padding: 3px 8px; }
+menu-bar-item:hover, menu-bar-item:open {
+  background: var(--accent-hover);
+  color: var(--accent-text);
+  bevel: 2px var(--accent-shadow) var(--accent-light);
+}
+menu {
+  background: var(--accent);
+  color: var(--accent-text);
+  padding: 3px;
+  bevel: 2px var(--accent-light) var(--accent-shadow);
+}
+menu-item { padding: 3px 8px; }
+menu-item:hover, menu-item:open {
+  background: var(--accent-hover);
+  color: var(--accent-text);
+  bevel: 2px var(--accent-shadow) var(--accent-light);
+}
+/* Gravé : un trait sombre sur un trait clair. */
+menu-separator { bevel: 1px var(--accent-shadow) var(--accent-light); }
+/* Flèche de sous-menu : triangle en relief, du bleu du menu. */
+menu-arrow {
+  arrow-shape: relief;
+  background: var(--accent);
+  bevel: 1px var(--accent-light) var(--accent-shadow);
+}
+
+/* Barres de défilement de Motif : gouttière en creux, curseur en relief,
+   flèches en triangles en relief (enfoncées : en creux). */
+scrollbar { background: var(--deep); bevel: 2px var(--shadow) var(--light); }
+scrollbar-thumb { background: var(--face); bevel: 2px var(--light) var(--shadow); }
+scrollbar-arrow {
+  arrow-shape: relief;
+  background: var(--face);
+  bevel: 2px var(--light) var(--shadow);
+}
+scrollbar-thumb:active, scrollbar-arrow:active { bevel: 2px var(--shadow) var(--light); }
+
+status-bar { padding: 3px 6px; }
+progress { color: var(--accent); bevel: 2px var(--shadow) var(--light); }
+tab { background: var(--face); bevel: 2px var(--light) var(--shadow); }
+
+dialog { background: var(--face); padding: 3px; bevel: 2px var(--light) var(--shadow); }
+dialog-title { background: var(--accent); color: var(--accent-text); padding: 3px 8px; }
+/* Toutes les boîtes dans la fenêtre, sur un fond assombri. */
+modal { mode: web; background: #0000003c; }
+
+/* Cracotte : le document. Les couleurs viennent des variantes. */
+cracotte-document { background: var(--page); color: var(--ink); padding: 16px 22px; }
+cracotte-title { color: var(--title); }
+cracotte-heading-1 { color: var(--heading-1); }
+cracotte-heading-2 { color: var(--heading-2); }
+cracotte-heading-3 { color: var(--heading-3); }
+cracotte-heading-4 { color: var(--heading-4); }
+cracotte-checkbox { color: var(--checkbox); }
+cracotte-checkbox:selected { color: var(--done); }
+cracotte-item:selected { color: var(--done-text); }
+cracotte-progress-count { color: var(--todo); }
+cracotte-progress-count:selected { color: var(--done); }
+cracotte-directive { color: var(--directive); }
+cracotte-link { color: var(--doc-link); }
+cracotte-cursor { background: var(--cursor); }
+cracotte-selection { background: var(--selection); }
+cracotte-mode-line {
+  background: var(--mode-line);
+  color: var(--mode-line-text);
+  padding: 3px 6px;
+  bevel: 2px var(--light) var(--shadow);
+}
+cracotte-mode-line:inactive {
+  background: var(--mode-line-inactive);
+  color: var(--mode-line-inactive-text);
+}

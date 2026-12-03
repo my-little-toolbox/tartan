@@ -1,0 +1,10 @@
+[package]
+name = "tartan"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.95"
+description = "Tartan : thèmes en mini-CSS communs à Wasabi et Cracotte"
+
+[dependencies]
+# Même version qu'eframe dans Wasabi et Cracotte : un seul egui.
+egui = { version = "0.37", default-features = false }

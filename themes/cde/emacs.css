@@ -1,0 +1,26 @@
+/* CDE Emacs : le document aux couleurs d'Emacs sur fond DarkSlateGray,
+   dans l'habillage de CDE (celui de style.css, comme CDE Classic). */
+@import "style.css";
+@variant "Emacs";
+
+:root {
+  --page: #2f4f4f;                    /* DarkSlateGray */
+  --ink: #f5deb3;                     /* wheat */
+  --title: #afeeee;                   /* PaleTurquoise */
+  --heading-1: #87cefa;               /* LightSkyBlue */
+  --heading-2: #eedd82;               /* LightGoldenrod */
+  --heading-3: #00ffff;               /* Cyan */
+  --heading-4: #ff7f24;               /* chocolate1 */
+  --checkbox: #ffffff;
+  --done: #98fb98;                    /* PaleGreen */
+  --done-text: #9fb0a8;
+  --todo: #ffc0cb;                    /* Pink */
+  --directive: #7fffd4;               /* Aquamarine */
+  --doc-link: #00ffff;                /* cyan1, face link d'Emacs */
+  --cursor: #da70d6;                  /* orchid */
+  --selection: #0000cd;               /* blue3 */
+  --mode-line: #bfbfbf;
+  --mode-line-text: #000000;
+  --mode-line-inactive: #4d4d4d;      /* grey30 */
+  --mode-line-inactive-text: #cccccc; /* grey80 */
+}

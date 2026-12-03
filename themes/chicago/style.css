@@ -1,0 +1,150 @@
+/* Famille Chicago : la forme de Windows 95/98, d'après le thème
+   « Chicago 95 » de Wasabi. Les variantes (95.css ; 98 et Sport plus tard)
+   importent ce fichier et changent des couleurs.
+
+   Reliefs doubles d'un pixel par couche, coins opposés à l'arête
+   bas-droite, angles droits, sans ombre ; texte en 12,5 points ; boîtes de
+   dialogue dans une fenêtre du système à part. Une variante définit aussi
+   les couleurs du terminal (--terminal-text, --ansi-0 à --ansi-15). */
+
+@theme "Chicago";
+
+:root {
+  --text: #000000;
+  --weak-text: #808080;
+  --face: #c0c0c0;           /* fenêtres et boutons */
+  --face-hover: #d0d0d0;
+  --field: #ffffff;
+  --selection: #000080;
+  --selection-text: #ffffff;
+  --accent: #000080;          /* blocs de la barre de progression */
+  --menu-selection: #000080;
+  --menu-selection-text: #ffffff;
+  --tooltip: #ffffe1;
+  --tooltip-text: #000000;
+  --highlight: #ffffff;
+  --light: #dfdfdf;
+  --shadow: #808080;
+  --dark-shadow: #0a0a0a;
+  --title-bar: #000080;
+  --title-bar-text: #ffffff;
+  --title-bar-inactive: #808080;
+  --title-bar-inactive-text: #c0c0c0;
+}
+
+window, panel {
+  background: var(--face);
+  color: var(--text);
+  font-size: 12.5px;
+  bevel-corners: bottom-right;
+}
+window:disabled { color: var(--weak-text); }
+
+/* Relief des boutons : en saillie, enfoncé à l'appui. */
+button {
+  background: var(--face);
+  padding: 2px 8px;
+  bevel: 1px var(--highlight) var(--dark-shadow), 1px var(--light) var(--shadow);
+  bevel-corners: bottom-right;
+}
+button:hover { background: var(--face-hover); }
+button:active {
+  bevel: 1px var(--shadow) var(--highlight), 1px var(--dark-shadow) var(--light);
+}
+/* Bouton d'une boîte de dialogue : plus d'air. */
+dialog-button { padding: 5px 14px; }
+
+/* Bouton plat (barre d'outils) : relief léger au survol, creux à l'appui. */
+toolbar-button { bevel: none; bevel-corners: bottom-right; }
+toolbar-button:hover { bevel: 1px var(--highlight) var(--shadow); }
+toolbar-button:active { bevel: 1px var(--shadow) var(--highlight); }
+
+field {
+  background: var(--field);
+  color: var(--text);
+  bevel: 1px var(--shadow) var(--highlight), 1px var(--dark-shadow) var(--light);
+  bevel-corners: bottom-right;
+}
+link { color: var(--selection); }
+list { background: var(--field); }
+list-item:selected { background: var(--selection); color: var(--selection-text); }
+
+menu-bar { background: var(--face); padding: 0px; }
+menu-bar-item:hover, menu-bar-item:open {
+  background: var(--menu-selection);
+  color: var(--menu-selection-text);
+}
+/* Menus : deux pixels de relief, puis un point avant les entrées. */
+menu {
+  background: var(--face);
+  padding: 3px;
+  margin: 0px;              /* sous-menus collés */
+  bevel: 1px var(--highlight) var(--dark-shadow), 1px var(--light) var(--shadow);
+  bevel-corners: bottom-right;
+}
+menu-item { padding: 2px 20px; }
+menu-item:hover, menu-item:open {
+  background: var(--menu-selection);
+  color: var(--menu-selection-text);
+}
+menu-separator {
+  bevel: 1px var(--shadow) var(--highlight);
+  bevel-corners: bottom-right;
+}
+
+/* Barres de défilement de Windows 95 : fond tramé (plus sombre sous le
+   pointeur maintenu), curseur et boutons en relief, petite flèche noire ;
+   bouton enfoncé à plat, cerné de gris, flèche décalée d'un pixel. */
+scrollbar { background: var(--face); pattern: var(--highlight); bevel: none; }
+scrollbar:active { background: var(--shadow); pattern: var(--dark-shadow); }
+scrollbar-thumb, scrollbar-arrow {
+  background: var(--face);
+  bevel: 1px var(--highlight) var(--dark-shadow), 1px var(--light) var(--shadow);
+  bevel-corners: bottom-right;
+}
+scrollbar-arrow { arrow-shape: glyph; color: var(--text); }
+scrollbar-arrow:active { bevel: none; border: 1px var(--shadow); }
+
+tooltip {
+  background: var(--tooltip);
+  color: var(--tooltip-text);
+  border: 1px var(--tooltip-text);
+  padding: 2px 4px;
+  radius: 0;
+}
+tab {
+  background: var(--face);
+  bevel: 1px var(--highlight) var(--dark-shadow), 1px var(--light) var(--shadow);
+  bevel-corners: bottom-right;
+}
+status-bar {
+  background: var(--face);
+  bevel: 1px var(--shadow) var(--highlight);
+  bevel-corners: bottom-right;
+}
+progress {
+  background: var(--face);
+  color: var(--accent);
+  bevel: 1px var(--shadow) var(--highlight);
+  bevel-corners: bottom-right;
+}
+dialog { background: var(--face); padding: 12px; }
+
+/* Boîtes de dialogue : fenêtre du système à part. */
+modal { mode: system; }
+
+/* Terminal façon invite MS-DOS. */
+wasabi-terminal { background: var(--ansi-0); color: var(--terminal-text); }
+wasabi-terminal:selected { background: var(--terminal-text); color: var(--ansi-0); }
+
+/* Cracotte : lignes de mode comme les barres de titre de Windows 95,
+   bleu marine pour la zone qui a le clavier, gris pour l'autre. */
+cracotte-mode-line {
+  background: var(--title-bar);
+  color: var(--title-bar-text);
+  padding: 3px 6px;
+}
+cracotte-mode-line:inactive {
+  background: var(--title-bar-inactive);
+  color: var(--title-bar-inactive-text);
+}
