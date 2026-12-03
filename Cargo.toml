@@ -8,3 +8,7 @@ description = "Tartan : thèmes en mini-CSS communs à Wasabi et Cracotte"
 [dependencies]
 # Même version qu'eframe dans Wasabi et Cracotte : un seul egui.
 egui = { version = "0.37", default-features = false }
+
+[dev-dependencies]
+# La vitrine (examples/vitrine.rs) : même eframe que Wasabi et Cracotte.
+eframe = { version = "0.37", default-features = false, features = ["default_fonts", "glow", "wayland", "x11"] }

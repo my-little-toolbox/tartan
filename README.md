@@ -21,6 +21,32 @@ forme et change des couleurs. Identifiant : `famille/variante`.
 | `cde/emacs` | CDE Emacs | même habillage, document de Cracotte aux couleurs d'Emacs |
 | `chicago/95` | Chicago 95 | Windows 95/98 (celui de Wasabi) |
 
+## Aperçu
+
+Chaque thème livré dans la **vitrine** (`examples/vitrine.rs`) : tous les
+composants, dans leurs états (menu ouvert et entrée survolée, boutons au
+repos, survolés, enfoncés, inactifs, barres de défilement, boîte de
+dialogue, document de Cracotte, terminal de Wasabi…), dessinés d'après le
+thème seul.
+
+### CDE Classic
+
+![CDE Classic](docs/apercu/cde-classic.png)
+
+### CDE Emacs
+
+![CDE Emacs](docs/apercu/cde-emacs.png)
+
+### Chicago 95
+
+![Chicago 95](docs/apercu/chicago-95.png)
+
+```bash
+cargo run --example vitrine -- cde/classic             # thèmes du dépôt
+cargo run --example vitrine -- chicago/ocean ~/.local/share/tartan
+outils/captures.sh                                     # refait docs/apercu/ (Xvfb, xdotool, ImageMagick)
+```
+
 ## Installation
 
 ```bash

@@ -27,6 +27,8 @@ cargo fmt --check
 cargo clippy --all-targets -- -D warnings
 cargo test
 ./install.sh --prefix "$(mktemp -d)"   # jamais dans le ~/.local de l'utilisateur pour un essai
+cargo run --example vitrine -- cde/classic
+outils/captures.sh                    # aperçus du README (docs/apercu/), sous Xvfb
 ```
 
 ## Règles
@@ -53,6 +55,12 @@ cargo test
    temporaires, jamais ceux de l'utilisateur.
 5. Changer l'API publique oblige à adapter Cracotte et Wasabi dans la même
    livraison.
+6. **Vitrine** (`examples/vitrine.rs`, demandée par l'utilisateur) : tout
+   composant de `COMPONENTS` y est dessiné, dans ses états, d'après le
+   thème seul (rien de fonctionnel). Un composant, un état ou un thème
+   livré nouveau y entre ; un changement de rendu d'un thème livré refait
+   les aperçus du README (`outils/captures.sh`, PNG 8 bits dans
+   `docs/apercu/`).
 
 ## Dépôt
 
