@@ -15,6 +15,9 @@
   --done: #98fb98;                    /* PaleGreen */
   --done-text: #9fb0a8;
   --todo: #ffc0cb;                    /* Pink */
+  --todo-keyword: #ffc0cb;            /* Pink, face org-todo */
+  --done-keyword: #98fb98;            /* PaleGreen, face org-done */
+  --priority: #00ffff;                /* Cyan1, face org-priority */
   --directive: #7fffd4;               /* Aquamarine */
   --doc-link: #00ffff;                /* cyan1, face link d'Emacs */
   --cursor: #da70d6;                  /* orchid */

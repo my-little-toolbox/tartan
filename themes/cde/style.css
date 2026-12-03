@@ -124,6 +124,9 @@ cracotte-checkbox:selected { color: var(--done); }
 cracotte-item:selected { color: var(--done-text); }
 cracotte-progress-count { color: var(--todo); }
 cracotte-progress-count:selected { color: var(--done); }
+cracotte-todo-keyword { color: var(--todo-keyword); }
+cracotte-todo-keyword:selected { color: var(--done-keyword); }
+cracotte-priority { color: var(--priority); }
 cracotte-directive { color: var(--directive); }
 cracotte-link { color: var(--doc-link); }
 cracotte-cursor { background: var(--cursor); }

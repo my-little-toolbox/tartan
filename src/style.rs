@@ -65,6 +65,11 @@ pub const COMPONENTS: &[(&str, &str)] = &[
         "cracotte-progress-count",
         "Cracotte : avancement [1/3] (selected : complet)",
     ),
+    (
+        "cracotte-todo-keyword",
+        "Cracotte : état À FAIRE d'un titre (selected : FAIT)",
+    ),
+    ("cracotte-priority", "Cracotte : priorité d'un titre [#A]"),
     ("cracotte-directive", "Cracotte : directives"),
     ("cracotte-link", "Cracotte : liens"),
     ("cracotte-cursor", "Cracotte : curseur"),

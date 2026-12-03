@@ -14,6 +14,9 @@
   --done: #2e7d32;
   --done-text: #6e625a;
   --todo: #a0283c;
+  --todo-keyword: #b01e1e;
+  --done-keyword: #2e7d32;
+  --priority: #6e2e8a;
   --directive: #3e6e8a;
   --doc-link: #1e4e8e;
   --cursor: #000000;
