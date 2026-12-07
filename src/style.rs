@@ -70,6 +70,10 @@ pub const COMPONENTS: &[(&str, &str)] = &[
         "Cracotte : état À FAIRE d'un titre (selected : FAIT)",
     ),
     ("cracotte-priority", "Cracotte : priorité d'un titre [#A]"),
+    (
+        "cracotte-tag",
+        "Cracotte : badges des étiquettes d'un titre (inactive : héritées)",
+    ),
     ("cracotte-directive", "Cracotte : directives"),
     ("cracotte-link", "Cracotte : liens"),
     ("cracotte-cursor", "Cracotte : curseur"),
