@@ -69,7 +69,22 @@ pub const COMPONENTS: &[(&str, &str)] = &[
         "cracotte-todo-keyword",
         "Cracotte : état À FAIRE d'un titre (selected : FAIT)",
     ),
-    ("cracotte-priority", "Cracotte : priorité d'un titre [#A]"),
+    (
+        "cracotte-priority",
+        "Cracotte : dates d'un titre (prévu, échéance)",
+    ),
+    (
+        "cracotte-priority-a",
+        "Cracotte : pastille de la priorité A (fond, lettre)",
+    ),
+    (
+        "cracotte-priority-b",
+        "Cracotte : pastille de la priorité B (fond, lettre)",
+    ),
+    (
+        "cracotte-priority-c",
+        "Cracotte : pastille de la priorité C (fond, lettre)",
+    ),
     (
         "cracotte-tag",
         "Cracotte : badges des étiquettes d'un titre (inactive : héritées)",

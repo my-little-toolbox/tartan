@@ -18,6 +18,12 @@
   --todo-keyword: #ffc0cb;            /* Pink, face org-todo */
   --done-keyword: #98fb98;            /* PaleGreen, face org-done */
   --priority: #00ffff;                /* Cyan1, face org-priority */
+  --priority-a: #ff4040;              /* pastilles : rouge, */
+  --priority-a-text: #000000;
+  --priority-b: #ff8c00;              /* DarkOrange, */
+  --priority-b-text: #000000;
+  --priority-c: #ffd700;              /* Gold */
+  --priority-c-text: #000000;
   --tag: #eedd82;                     /* LightGoldenrod */
   --tag-inherited: #9fb0a8;           /* comme le texte éteint */
   --directive: #7fffd4;               /* Aquamarine */
