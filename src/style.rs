@@ -122,6 +122,10 @@ pub const COMPONENTS: &[(&str, &str)] = &[
         "Wasabi : suppression (modal-confirm)",
     ),
     (
+        "wasabi-modal-paste",
+        "Wasabi : coller sur des noms déjà pris (modal-confirm)",
+    ),
+    (
         "wasabi-modal-empty-trash",
         "Wasabi : vider la corbeille (modal-confirm)",
     ),
