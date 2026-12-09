@@ -130,6 +130,10 @@ pub const COMPONENTS: &[(&str, &str)] = &[
         "Wasabi : vider la corbeille (modal-confirm)",
     ),
     (
+        "wasabi-modal-delete-branch",
+        "Wasabi : suppression d'une branche Git (modal-confirm)",
+    ),
+    (
         "wasabi-modal-gitignore",
         "Wasabi : .wasabicfg et Git (modal-confirm)",
     ),
