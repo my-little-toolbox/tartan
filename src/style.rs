@@ -91,6 +91,22 @@ pub const COMPONENTS: &[(&str, &str)] = &[
     ),
     ("cracotte-directive", "Cracotte : directives"),
     ("cracotte-link", "Cracotte : liens"),
+    ("cracotte-code", "Cracotte : bloc de code (fond, texte)"),
+    ("cracotte-code-keyword", "Cracotte : code, mots-clés"),
+    (
+        "cracotte-code-type",
+        "Cracotte : code, types (et registres, variables $, clefs)",
+    ),
+    ("cracotte-code-string", "Cracotte : code, chaînes"),
+    ("cracotte-code-comment", "Cracotte : code, commentaires"),
+    (
+        "cracotte-code-number",
+        "Cracotte : code, nombres et constantes",
+    ),
+    (
+        "cracotte-code-function",
+        "Cracotte : code, fonctions et étiquettes",
+    ),
     ("cracotte-cursor", "Cracotte : curseur"),
     ("cracotte-selection", "Cracotte : sélection"),
     (

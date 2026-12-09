@@ -134,6 +134,13 @@ cracotte-tag { color: var(--tag); }
 cracotte-tag:inactive { color: var(--tag-inherited); }
 cracotte-directive { color: var(--directive); }
 cracotte-link { color: var(--doc-link); }
+cracotte-code { background: var(--code-page); color: var(--code-ink); }
+cracotte-code-keyword { color: var(--code-keyword); }
+cracotte-code-type { color: var(--code-type); }
+cracotte-code-string { color: var(--code-string); }
+cracotte-code-comment { color: var(--code-comment); }
+cracotte-code-number { color: var(--code-number); }
+cracotte-code-function { color: var(--code-function); }
 cracotte-cursor { background: var(--cursor); }
 cracotte-selection { background: var(--selection); }
 cracotte-mode-line {

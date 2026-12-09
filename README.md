@@ -105,7 +105,9 @@ Communs : `window`, `panel`, `menu-bar`, `menu-bar-item`, `menu`,
 `progress`, `dialog`, `dialog-title`, `link`.
 
 Propres à une application, préfixés par son nom : `cracotte-document`,
-`cracotte-heading-1`… ; `wasabi-terminal` (`:selected`, couleurs
+`cracotte-heading-1`…, `cracotte-code` (blocs de code) et
+`cracotte-code-keyword`, `-type`, `-string`, `-comment`, `-number`,
+`-function` (coloration syntaxique) ; `wasabi-terminal` (`:selected`, couleurs
 `--ansi-0` à `--ansi-15`, `--terminal-cursor`). La liste complète, avec une description, est
 `tartan::COMPONENTS` (`src/style.rs`).
 

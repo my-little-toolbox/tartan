@@ -27,6 +27,14 @@
   --tag-inherited: #8a7e74;
   --directive: #3e6e8a;
   --doc-link: #1e4e8e;
+  --code-page: #ebe3dc;               /* blocs de code : papier plus clair */
+  --code-ink: #000000;
+  --code-keyword: #7a1e6e;
+  --code-type: #6e4e00;
+  --code-string: #2e6e2e;
+  --code-comment: #6e625a;
+  --code-number: #a0402a;
+  --code-function: #1e4e8e;
   --cursor: #000000;
   --selection: #78b0c0;
   --mode-line: #5496a8;
